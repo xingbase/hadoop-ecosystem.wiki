@@ -47,15 +47,18 @@ server.2=master2:2888:3888
 server.3=worker1:2888:3888
 ```
 
-myid (master1, master2, worker1)
+### myid
+master1 server
 ```sh
 echo '1' > $ZK_HOME/data/myid
 ```
 
+master2 server
 ```sh
 echo '2' > $ZK_HOME/data/myid
 ```
 
+worker1 server
 ```sh
 echo '3' > $ZK_HOME/data/myid
 ```
