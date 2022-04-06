@@ -227,12 +227,21 @@ hdfs namenode -bootstrapStandby
 ```
 
 ## Startup
+Start dfs script
 ```sh
 start-dfs.sh
 ```
-
+Start yarn script
 ```sh
 start-yarn.sh
+```
+
+Use `yarn` command if you do not have enough computer resources
+```sh
+yarn --daemon start resourcemanager
+```
+```sh
+yarn --daemon start nodemanager
 ```
 
 Start mapred daemon on master1 server
