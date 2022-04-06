@@ -139,6 +139,7 @@ source ~/.bashrc
         <name>yarn.resourcemanager.hostname</name>
         <value>master1</value>
     </property>
+    <!--
     <property>
         <name>yarn.scheduler.maximum-allocation-mb</name>
         <value>4098</value>
@@ -151,6 +152,7 @@ source ~/.bashrc
         <name>yarn.nodemanager.resource.cpu-vcores</name>
         <value>4</value>
     </property>
+    -->
     <property>
         <name>yarn.nodemanager.vmem-check-enabled</name>
         <value>false</value>
