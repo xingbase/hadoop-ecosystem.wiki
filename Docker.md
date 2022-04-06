@@ -1,66 +1,80 @@
-### Install
+## Install
 ```sh
-$ brew install docker
+brew install docker
 ```
 
-### Network
+## Network
 ```sh
-$ docker network create --gateway 172.19.0.1 --subnet 172.19.0.0/16 hadoop-cluster-net
+docker network create --gateway 172.19.0.1 --subnet 172.19.0.0/16 hadoop-cluster-net
 ```
 
-### CLI Tips
+## CLI Tips
+stop active all containers
 ```sh
-# stop active all containers
-$ docker stop $(docker ps -aq)
-
-# remove all containers
-$ docker rm $(docker ps -aq)
-
-# remove all images
-$ docker rmi $(docker ps -aq)
+docker stop $(docker ps -aq)
 ```
 
-### Run Containers
+remove all containers
 ```sh
-# NameNode master(primary) server
-$ docker run -d --privileged --network hadoop-cluster-net --ip 172.19.0.10 -p 50070:50070 -p 8088:8088 --hostname master1 --name master1 centos /sbin/init
-
-# NameNode master(secondary) server
-$ docker run -d --privileged --network hadoop-cluster-net --ip 172.19.0.11 -p 50071:50070 -p 8089:8088 --hostname master2 --name master2 centos /sbin/init
-
-# DataNode worker1
-$ docker run -d --privileged --network hadoop-cluster-net --ip 172.19.0.12 --hostname worker1 --name worker1 centos /sbin/init
-
-# DataNode worker2
-$ docker run -d --privileged --network hadoop-cluster-net --ip 172.19.0.13 --hostname worker2 --name worker2 centos /sbin/init
+docker rm $(docker ps -aq)
 ```
 
-### SSH
+remove all images
+```sh
+docker rmi $(docker ps -aq)
+```
+
+## Run Containers
+NameNode master (primary) server
+```sh
+docker run -d --privileged --network hadoop-cluster-net --ip 172.19.0.10 -p 50070:50070 -p 8088:8088 --hostname master1 --name master1 centos /sbin/init
+```
+
+NameNode master (secondary) server
+```sh
+docker run -d --privileged --network hadoop-cluster-net --ip 172.19.0.11 -p 50071:50070 -p 8089:8088 --hostname master2 --name master2 centos /sbin/init
+```
+
+DataNode worker1
+```sh
+docker run -d --privileged --network hadoop-cluster-net --ip 172.19.0.12 --hostname worker1 --name worker1 centos /sbin/init
+```
+
+DataNode worker2
+```sh
+docker run -d --privileged --network hadoop-cluster-net --ip 172.19.0.13 --hostname worker2 --name worker2 centos /sbin/init
+```
+
+## SSH
 #### Connect to centos containers
 ```sh
-$ docker exec -it master1 /bin/bash
+docker exec -it master1 /bin/bash
 
-$ docker exec -it master2 /bin/bash
+docker exec -it master2 /bin/bash
 
-$ docker exec -it worker1 /bin/bash
+docker exec -it worker1 /bin/bash
 
-$ docker exec -it worker2 /bin/bash
+docker exec -it worker2 /bin/bash
 
-
-$ cat /etc/hostname
+cat /etc/hostname
 ```
 
 #### yum
 [ISSUE] Failed to download metadata for repo ‘AppStream’ [CentOS]
+Go to the /etc/yum.repos.d/ directory.
 ```sh
-# Go to the /etc/yum.repos.d/ directory.
-$ cd /etc/yum.repos.d/
-# Run the below commands
-$ sed -i 's/mirrorlist/#mirrorlist/g' /etc/yum.repos.d/CentOS-*
-$ sed -i 's|#baseurl=http://mirror.centos.org|baseurl=http://vault.centos.org|g' /etc/yum.repos.d/CentOS-*
+cd /etc/yum.repos.d/
+```
 
-# Install S/W
-$ yum install -y openssh-* wget rsync vim net-tools
+Run the below commands
+```sh
+sed -i 's/mirrorlist/#mirrorlist/g' /etc/yum.repos.d/CentOS-*
+sed -i 's|#baseurl=http://mirror.centos.org|baseurl=http://vault.centos.org|g' /etc/yum.repos.d/CentOS-*
+```
+
+Install S/W
+```sh
+yum install -y openssh-* wget rsync vim net-tools
 ```
 
 #### ssh-keygen
@@ -141,20 +155,15 @@ chmod 644 ~/.ssh/authorized_keys
 chmod 644 ~/.ssh/known_hosts
 ```
 
-#### JDK11
+# JDK11
+Install
 ```sh
-# install jdk
 $ yum install -y java-11-openjdk java-11-openjdk-devel
+```
 
-# setup env
-$ echo 'export JAVA_HOME=/usr/lib/jvm/java-11-openjdk' >> ~/.bashrc
+Setup env
+```sh
+echo 'export JAVA_HOME=/usr/lib/jvm/java-11-openjdk' >> ~/.bashrc
 
-$ source ~/.bashrc
-
-$ echo $JAVA_HOME
-/usr/lib/jvm/java-11-openjdk
-
-# check java process
-$ jps
-562 Jps
+source ~/.bashrc
 ```
