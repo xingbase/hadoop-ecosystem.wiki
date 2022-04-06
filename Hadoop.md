@@ -26,7 +26,7 @@ echo 'export HADOOP_MAPRED_HOME=$HADOOP_HOME' >> ~/.bashrc
 echo 'export PATH=$PATH:$HADOOP_HOME/bin' >> ~/.bashrc
 echo 'export PATH=$PATH:$HADOOP_HOME/sbin' >> ~/.bashrc
 
-$ source ~/.bashrc
+source ~/.bashrc
 ```
 
 ## Configuration
