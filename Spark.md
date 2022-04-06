@@ -4,10 +4,12 @@ Download
 wget https://dlcdn.apache.org/spark/spark-3.2.1/spark-3.2.1-bin-hadoop3.2.tgz
 ```
 
+Unzip file to `/usr/local` path
 ```sh
 tar -xzvf spark-3.2.1-bin-hadoop3.2.tgz -C /usr/local
 ```
 
+Rename spark folder
 ```sh
 mv /usr/local/spark-3.2.1-bin-hadoop3.2 /usr/local/spark
 ```
@@ -18,6 +20,15 @@ echo 'export PATH=$PATH:$SPARK_HOME/bin' >> ~/.bashrc
 echo 'export PATH=$PATH:$SPARK_HOME/sbin' >> ~/.bashrc
 
 source ~/.bashrc
+```
+Python3
+```sh
+yum install -y python3
+```
+
+pyspark
+```sh
+pip3 install pyspark findspark
 ```
 
 ## Setup
