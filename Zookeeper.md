@@ -1,31 +1,29 @@
-### Install
-- download zookeeper
+## Install
+Download zookeeper
 ```sh
 wget https://dlcdn.apache.org/zookeeper/zookeeper-3.8.0/apache-zookeeper-3.8.0-bin.tar.gz
 ```
 
-- unzip file to `/usr/local` path
+Unzip file to `/usr/local` path
 ```sh
 tar -zxvf apache-zookeeper-3.8.0-bin.tar.gz -C /usr/local
 ```
 
-- rename zookeeper folder
+Rename zookeeper folder
 ```sh
 mv /usr/local/apache-zookeeper-3.8.0-bin /usr/local/zookeeper
 ```
 
-- setup env
+Setup env
 ```sh
 echo 'export export ZK_HOME=/usr/local/zookeeper' >> ~/.bashrc
 echo 'export PATH=$PATH:$ZK_HOME/bin' >> ~/.bashrc
 echo 'export PATH=$PATH:$ZK_HOME/sbin' >> ~/.bashrc
-```
 
-```sh
 source ~/.bashrc
 ```
 
-### Setup
+## Setup
 ```sh
 mkdir -p $ZK_HOME/data
 mkdir -p $ZK_HOME/logs
@@ -33,12 +31,12 @@ mkdir -p $ZK_HOME/logs
 cp -f $ZK_HOME/conf/zoo_sample.cfg $ZK_HOME/conf/zoo.cfg
 ```
 
-- edit zoo.cfg
+Edit zoo.cfg
 ```sh
 vim $ZK_HOME/conf/zoo.cfg
 ```
 
-- zoo.cfg
+zoo.cfg
 ```
 ...
 dataDir=/usr/local/zookeeper/data
@@ -49,23 +47,20 @@ server.2=master2:2888:3888
 server.3=worker1:2888:3888
 ```
 
-- make myid (master1, master2, worker1)
+myid (master1, master2, worker1)
 ```sh
-# master1
 echo '1' > $ZK_HOME/data/myid
 ```
 
 ```sh
-# master2
 echo '2' > $ZK_HOME/data/myid
 ```
 
 ```sh
-# worker1
 echo '3' > $ZK_HOME/data/myid
 ```
 
-- edit `/etc/hosts` file
+Edit `/etc/hosts` file
 ```sh
 vim /etc/hosts
 ```
@@ -76,17 +71,17 @@ vim /etc/hosts
 172.19.0.12     worker1
 ```
 
-#### Startup
+## Startup
 ```sh
 zkServer.sh start
 ```
 
-#### Status (leader, follower)
+## Status (leader, follower)
 ```sh
 zkServer.sh status
 ```
 
-#### Shutdown
+## Shutdown
 ```sh
 zkServer.sh stop
 ```
