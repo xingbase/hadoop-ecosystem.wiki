@@ -148,7 +148,7 @@ chmod 644 ~/.ssh/authorized_keys
 chmod 644 ~/.ssh/known_hosts
 ```
 
-# JDK11
+## JDK11
 Install
 ```sh
 yum install -y java-11-openjdk java-11-openjdk-devel
