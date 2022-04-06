@@ -140,3 +140,21 @@ chmod 644 ~/.ssh/id_rsa.pub
 chmod 644 ~/.ssh/authorized_keys
 chmod 644 ~/.ssh/known_hosts
 ```
+
+#### JDK11
+```sh
+# install jdk
+$ yum install -y java-11-openjdk java-11-openjdk-devel
+
+# setup env
+$ echo 'export JAVA_HOME=/usr/lib/jvm/java-11-openjdk' >> ~/.bashrc
+
+$ source ~/.bashrc
+
+$ echo $JAVA_HOME
+/usr/lib/jvm/java-11-openjdk
+
+# check java process
+$ jps
+562 Jps
+```
