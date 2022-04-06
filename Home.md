@@ -8,3 +8,15 @@ Welcome to the hadoop-ecosystem wiki!
 
 ## Spark
 - Port: 18088
+
+## Hive
+
+## Impala
+
+## Sqoop
+
+## Hue
+
+## Oozie
+
+## Ambari
