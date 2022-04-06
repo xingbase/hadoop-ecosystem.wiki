@@ -34,7 +34,7 @@ pip3 install pyspark findspark
 ## Setup
 ### spark-env.sh
 ```sh
-cp $SPARK_HOME/conf/spark-env.sh.template $SPARK_HOME/conf/spark-env.sh 
+cp -f $SPARK_HOME/conf/spark-env.sh.template $SPARK_HOME/conf/spark-env.sh 
 ```
 
 ```sh
@@ -48,9 +48,28 @@ export SPARK_MASTER_WEBUI_PORT=18080
 
 ### spark-defaults.conf 
 ```sh
+cp -f $SPARK_HOME/conf/spark-defaults.conf.template $SPARK_HOME/conf/spark-defaults.conf
+```
+
+```sh
 spark.master              yarn
 spark.eventLog.enabled    true
 spark.eventLog.dir        /usr/local/spark/logs
+```
+### workers
+```sh
+cp -f $SPARK_HOME/conf/workers.template $SPARK_HOME/conf/workers
+```
+
+```
+#localhost
+worker1
+worker2
+```
+
+### Spark log dir
+```sh
+mkdir -p $SPARK_HOME/logs
 ```
 
 ## Startup
