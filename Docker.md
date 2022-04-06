@@ -104,6 +104,8 @@ systemctl start sshd.service
 Checks
 ```sh
 systemctl status sshd
+```
+```sh
 ● sshd.service - OpenSSH server daemon
    Loaded: loaded (/usr/lib/systemd/system/sshd.service; enabled; vendor preset: enabled)
    Active: active (running) since Wed 2022-04-06 02:21:57 UTC; 34s ago
