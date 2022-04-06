@@ -30,7 +30,7 @@ $ source ~/.bashrc
 ```
 
 ## Configuration
-hdfs-site.xml 
+### hdfs-site.xml 
 ```xml
 <configuration>
     <property>
