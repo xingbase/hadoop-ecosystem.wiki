@@ -104,7 +104,7 @@ $ source ~/.bashrc
 </configuration>
 ```
 
-core-site.xml
+### core-site.xml
 ```xml
 <configuration>
     <property>
@@ -122,7 +122,7 @@ core-site.xml
 </configuration>
 ```
 
-yarn-site.xml
+### yarn-site.xml
 ```xml
 <configuration>
 
@@ -146,7 +146,7 @@ yarn-site.xml
 </configuration>
 ```
 
-mapred-site.xml
+### mapred-site.xml
 ```xml
 <configuration>
     <property>
@@ -168,7 +168,7 @@ mapred-site.xml
 </configuration>
 ```
 
-hadoop-env.sh
+### hadoop-env.sh
 ```sh
 export JAVA_HOME=/usr/lib/jvm/java-11-openjdk
 export HADOOP_HOME=/usr/local/hadoop
@@ -181,7 +181,7 @@ export YARN_RESOURCEMANAGER_USER=root
 export YARN_NODEMANAGER_USER=root
 ```
 
-workers
+### workers
 ```sh
 worker1
 worker2
