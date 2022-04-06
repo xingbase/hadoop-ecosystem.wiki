@@ -34,6 +34,10 @@ pip3 install pyspark findspark
 ## Setup
 ### spark-env.sh
 ```sh
+cp $SPARK_HOME/conf/spark-env.sh.template $SPARK_HOME/conf/spark-env.sh 
+```
+
+```sh
 export JAVA_HOME=/usr/lib/jvm/java-11-openjdk
 export HADOOP_HOME=/usr/local/hadoop
 export HADOOP_CONF_DIR=/usr/local/hadoop/etc/hadoop
