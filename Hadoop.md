@@ -182,6 +182,7 @@ export YARN_NODEMANAGER_USER=root
 ```
 
 ### workers
+setting on master1, master2 server
 ```sh
 worker1
 worker2
@@ -205,7 +206,7 @@ WatchedEvent state:SyncConnected type:None path:null
 [zk: localhost:2181(CONNECTED) 1] quit
 ```
 ### JournalNode
-Start journalnode deamon
+Start journalnode deamon on (master1, master2, worker1) servers
 ```sh
 hdfs --daemon start journalnode
 ```
