@@ -188,6 +188,7 @@ worker2
 ```
 
 ## Setup
+### zkfc
 Init zkfc format
 ```sh
 hdfs zkfc -formatZK
@@ -203,12 +204,12 @@ WatchedEvent state:SyncConnected type:None path:null
 [dev-hadoop-cluster]
 [zk: localhost:2181(CONNECTED) 1] quit
 ```
-
+### JournalNode
 Start journalnode deamon
 ```sh
 hdfs --daemon start journalnode
 ```
-
+### NameNode
 Init namenode format on master1 server
 ```sh
 hdfs namenode -format
