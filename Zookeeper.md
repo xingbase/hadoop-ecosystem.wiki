@@ -16,7 +16,7 @@ mv /usr/local/apache-zookeeper-3.8.0-bin /usr/local/zookeeper
 
 Setup env
 ```sh
-echo 'export export ZK_HOME=/usr/local/zookeeper' >> ~/.bashrc
+echo 'export ZK_HOME=/usr/local/zookeeper' >> ~/.bashrc
 echo 'export PATH=$PATH:$ZK_HOME/bin' >> ~/.bashrc
 echo 'export PATH=$PATH:$ZK_HOME/sbin' >> ~/.bashrc
 
