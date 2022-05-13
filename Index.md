@@ -10,6 +10,7 @@ Welcome to the hadoop-ecosystem wiki!
 
 ## Spark
 - Port: 18088
+- https://github.com/xingbase/hadoop-ecosystem/wiki/Spark
 
 ## Hive
 
