@@ -22,3 +22,6 @@ Welcome to the hadoop-ecosystem wiki!
 ## Oozie
 
 ## Ambari
+
+## Zookeeper
+- https://github.com/xingbase/hadoop-ecosystem/wiki/Zookeeper
