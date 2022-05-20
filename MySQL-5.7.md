@@ -61,8 +61,7 @@ pid-file=/var/run/mysql/mysql.pid
 !includedir /etc/my.cnf.d
 ```
 
-### mysql_ssl_rsa_setup
+### mysqld init
 ```sh
-cd /usr/local/mysql/bin
-./mysql_ssl_rsa_setup
+mysqld --initialize --user=mysql
 ```
