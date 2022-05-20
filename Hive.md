@@ -38,6 +38,15 @@ ll /usr/local/hive/lib/mysql*
 -rw-r--r-- 1 root root   10476 Nov 16  2018 /usr/local/hive/lib/mysql-metadata-storage-0.12.0.jar
 ```
 
+## Configuration
+cd `/usr/local/hive/conf` path
+```sh
+```
+### hive-site.xml
+```xml
+
+```
+
 ## Reference
 - https://hive.apache.org/downloads.html
 - https://downloads.mysql.com/archives/c-j/
