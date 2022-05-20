@@ -38,8 +38,10 @@ vi /etc/my.cnf
 
 ```vim
 [mysqld]
-datadir=/var/lib/mysql
-socket=/var/lib/mysql/mysql.sock
+datadir=/data/mysql
+socket=/data/mysql/mysql.sock
+#datadir=/var/lib/mysql
+#socket=/var/lib/mysql/mysql.sock
 # Disabling symbolic-links is recommended to prevent assorted security risks
 symbolic-links=0
 # Settings user and group are ignored when systemd is used.
@@ -48,11 +50,19 @@ symbolic-links=0
 # instructions in http://fedoraproject.org/wiki/Systemd
 
 [mysqld_safe]
-log-error=/var/log/mariadb/mariadb.log
-pid-file=/var/run/mariadb/mariadb.pid
+#log-error=/var/log/mariadb/mariadb.log
+#pid-file=/var/run/mariadb/mariadb.pid
+log-error=/var/log/mysql/mysql.log
+pid-file=/var/run/mysql/mysql.pid
 
 #
 # include all files from the config directory
 #
 !includedir /etc/my.cnf.d
+```
+
+### mysql_ssl_rsa_setup
+```sh
+cd /usr/local/mysql/bin
+./mysql_ssl_rsa_setup
 ```
