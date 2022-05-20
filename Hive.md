@@ -97,7 +97,7 @@ cp hive-env.sh.template hive-env.sh
 </configuration>
 ```
 
-## Init Hive Schema
+## Init Metastore
 ```sh
 /usr/local/hive/bin/schematool -dbType mysql -initSchema
 ```
