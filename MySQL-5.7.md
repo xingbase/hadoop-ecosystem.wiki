@@ -20,5 +20,14 @@ groupadd mysql
 
 useradd -r -g mysql -s /bin/false mysql
 ```
+Export env
+```sh
+echo 'export MYSQL_HOME=/usr/local/mysql' >> ~/.bashrc
+```
+
+```sh
+mkdir -p /data/mysql
+```
+
 
 ## Configuration
