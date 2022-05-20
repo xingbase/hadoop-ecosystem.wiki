@@ -27,7 +27,10 @@ echo 'export MYSQL_HOME=/usr/local/mysql' >> ~/.bashrc
 
 ```sh
 mkdir -p /data/mysql
+chown -R irteamsu:irteamsu /data/mysql
 ```
 
-
 ## Configuration
+### my.cnf
+```sh
+```
