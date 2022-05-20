@@ -1,4 +1,4 @@
-## Install
+## Setup
 Download
 ```sh
 wget https://dev.mysql.com/get/Downloads/MySQL-5.7/mysql-5.7.38-el7-x86_64.tar.gz
