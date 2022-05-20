@@ -38,6 +38,12 @@ ll /usr/local/hive/lib/mysql*
 -rw-r--r-- 1 root root   10476 Nov 16  2018 /usr/local/hive/lib/mysql-metadata-storage-0.12.0.jar
 ```
 
+guave-27.0 for hadoop 3.x
+```sh
+wget https://repo1.maven.org/maven2/com/google/guava/guava/27.0-jre/guava-27.0-jre.jar
+cp guava-27.0-jre.jar /usr/local/hive/lib/guava-19.0.jar
+```
+
 ## Configuration
 copy of template
 ```sh
@@ -91,6 +97,12 @@ cp hive-env.sh.template hive-env.sh
 </configuration>
 ```
 
+## Init Hive Schema
+```sh
+/usr/local/hive/bin/schematool -dbType mysql -initSchema
+```
+
 ## Reference
 - https://hive.apache.org/downloads.html
 - https://downloads.mysql.com/archives/c-j/
+- https://cwiki.apache.org/confluence/display/Hive//GettingStarted
