@@ -60,7 +60,7 @@ cp hive-env.sh.template hive-env.sh
 <configuration>
   <property>
     <name>javax.jdo.option.ConnectionDriverName</name>
-    <value>com.mysql.cj.jdbc.Driver</value>
+    <value>com.mysql.jdbc.Driver</value>
     <description>Driver class name for a JDBC metastore</description>
   </property>
   <property>
