@@ -60,7 +60,7 @@ cp hive-env.sh.template hive-env.sh
 <configuration>
   <property>
     <name>javax.jdo.option.ConnectionDriverName</name>
-    <value>org.apache.derby.jdbc.EmbeddedDriver</value>
+    <value>com.mysql.cj.jdbc.Driver</value>
     <description>Driver class name for a JDBC metastore</description>
   </property>
   <property>
@@ -82,7 +82,6 @@ cp hive-env.sh.template hive-env.sh
       For example, jdbc:postgresql://myhost/db?ssl=true for postgres database.
     </description>
   </property>
-  <!-- for test -->
   <property>
     <name>hive.metastore.schema.verification</name>
     <value>false</value>
