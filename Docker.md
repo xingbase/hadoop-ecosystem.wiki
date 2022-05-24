@@ -152,6 +152,10 @@ chmod 644 ~/.ssh/known_hosts
 Install
 ```sh
 yum install -y java-11-openjdk java-11-openjdk-devel
+
+or 
+
+yum install -y java-1.8.0-openjdk java-1.8.0-openjdk-devel
 ```
 
 Setup env
