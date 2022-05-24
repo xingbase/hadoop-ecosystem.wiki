@@ -129,6 +129,23 @@ cp hive-env.sh.template hive-env.sh
 /usr/local/hive/bin/schematool -dbType mysql -initSchema
 ```
 
+## start metastore
+```sh
+hive --service metastore &
+```
+
+## hiveserver
+```sh
+hive --service hiveserver2 &>/dev/null &
+```
+
+## hive
+```sh
+hive
+
+hive > show databases;
+```
+
 ## Reference
 - https://hive.apache.org/downloads.html
 - https://downloads.mysql.com/archives/c-j/
