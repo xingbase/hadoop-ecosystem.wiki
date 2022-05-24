@@ -11,6 +11,8 @@ $ mv /usr/local/apache-hive-3.1.2-bin/ /usr/local/hive
 Setup env
 ```sh
 echo 'export HIVE_HOME=/usr/local/hive' >> ~/.bashrc
+echo 'export HIVE_CONF_DIR=$HIVE_HOME/conf' >> ~/.bashrc
+echo 'export PATH=$PATH:$HIVE_HOME/bin' >> ~/.bashrc
 source ~/.bashrc
 ```
 
