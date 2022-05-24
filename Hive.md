@@ -83,6 +83,32 @@ cp hive-env.sh.template hive-env.sh
     </description>
   </property>
   <property>
+    <name>hive.metastore.db.type</name>
+    <value>mysql</value>
+    <description>
+      Expects one of [derby, oracle, mysql, mssql, postgres].
+      Type of database used by the metastore. Information schema &amp; JDBCStorageHandler depend on it.
+    </description>
+  </property>
+  <property>
+    <name>hive.metastore.warehouse.dir</name>
+    <value>/user/hive/warehouse</value>
+    <description>location of default database for the warehouse</description>
+  </property>
+  <property>
+    <name>hive.metastore.uris</name>
+    <value>thrift://127.0.0.1:9083</value>
+    <description>Thrift URI for the remote metastore. Used by metastore client to connect to remote metastore.</description>
+  </property>
+  <property>
+    <name>hive.txn.xlock.iow</name>
+    <value>true</value>
+    <description>
+      Ensures commands with OVERWRITE (such as INSERT OVERWRITE) acquire Exclusive locks for transactional tables.  This ensures that inserts (w/o overwrite) running concurrently
+      are not hidden by the INSERT OVERWRITE.
+    </description>
+  </property>
+  <property>
     <name>hive.metastore.schema.verification</name>
     <value>false</value>
     <description>
